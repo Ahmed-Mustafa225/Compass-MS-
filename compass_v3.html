@@ -1,0 +1,1509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Compass Marketing Solutions — Dubai's full-service marketing agency specialising in real estate, e-commerce, automotive, and corporate services. We engineer decisions that drive real revenue."/>
+<meta name="keywords" content="marketing agency Dubai, real estate marketing UAE, e-commerce marketing, digital marketing Dubai, behavioral marketing"/>
+<meta property="og:title" content="Compass Marketing Solutions — Dubai"/>
+<meta property="og:description" content="Full-service marketing agency based in Dubai. We engineer decisions that drive real revenue across real estate, e-commerce, automotive, and corporate services."/>
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="en_AE"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<title>Compass Marketing Solutions — Dubai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,300&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#09090b;
+  --bg2:#0f0f11;
+  --bg3:#141417;
+  --white:#ffffff;
+  --blue:#3f66ae;
+  --blue2:#5a85d4;
+  --blue3:rgba(63,102,174,0.15);
+  --muted:rgba(255,255,255,0.45);
+  --border:rgba(255,255,255,0.06);
+  --H:'Montserrat',sans-serif;
+  --B:'Open Sans',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:var(--B);overflow-x:hidden;cursor:none}
+
+/* ─── SKIP LINK ─── */
+.skip-link{
+  position:fixed;top:-100%;left:50%;transform:translateX(-50%);
+  background:var(--blue);color:white;
+  font-family:var(--H);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  padding:10px 24px;z-index:99999;text-decoration:none;
+  transition:top .2s;
+}
+.skip-link:focus{top:12px}
+
+/* ─── SCROLL PROGRESS ─── */
+#PROGRESS{
+  position:fixed;top:0;left:0;right:0;z-index:9999;
+  height:2px;background:transparent;pointer-events:none;
+}
+#PROGRESS-FILL{
+  height:100%;width:0%;
+  background:linear-gradient(90deg,var(--blue),var(--blue2));
+  transition:width .08s linear;
+}
+
+/* ─── PRELOADER ─── */
+#PL{
+  position:fixed;inset:0;z-index:9998;
+  background:var(--bg);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;
+  transition:opacity .8s ease;
+}
+#PL.gone{opacity:0;pointer-events:none}
+.pl-logo{
+  display:flex;align-items:center;gap:14px;
+  opacity:0;animation:plFade .6s .2s ease forwards;
+}
+.pl-logo svg{width:54px;height:54px;filter:drop-shadow(0 0 20px rgba(63,102,174,.5))}
+.pl-name{
+  font-family:var(--H);font-size:22px;font-weight:900;letter-spacing:.06em;
+  display:flex;flex-direction:column;
+}
+.pl-name-main{color:var(--white)}
+.pl-name-sub{font-size:10px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-top:3px}
+.pl-bar{
+  width:220px;height:1px;background:rgba(255,255,255,.08);
+  overflow:hidden;position:relative;
+  opacity:0;animation:plFade .4s .5s ease forwards;
+}
+.pl-bar-fill{
+  position:absolute;top:0;left:0;height:100%;width:0;
+  background:linear-gradient(90deg,var(--blue),var(--blue2));
+  animation:plBar 1.3s .6s ease forwards;
+}
+.pl-tag{
+  font-family:var(--H);font-size:10px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+  color:rgba(255,255,255,.2);
+  opacity:0;animation:plFade .4s .8s ease forwards;
+}
+@keyframes plFade{to{opacity:1}}
+@keyframes plBar{to{width:100%}}
+
+/* ─── CURSOR ─── */
+#C-DOT{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--blue);
+  position:fixed;top:0;left:0;z-index:9997;
+  pointer-events:none;transform:translate(-50%,-50%);
+  transition:width .2s,height .2s,background .2s;
+}
+#C-RING{
+  width:38px;height:38px;border-radius:50%;
+  border:1px solid rgba(63,102,174,.35);
+  position:fixed;top:0;left:0;z-index:9996;
+  pointer-events:none;transform:translate(-50%,-50%);
+  transition:width .3s,height .3s,border-color .3s,border-width .3s;
+}
+#C-GLOW{
+  width:280px;height:280px;border-radius:50%;
+  background:radial-gradient(circle,rgba(63,102,174,.13) 0%,transparent 68%);
+  position:fixed;top:0;left:0;z-index:9995;
+  pointer-events:none;transform:translate(-50%,-50%);
+}
+#C-DOT.hover{width:12px;height:12px;background:var(--blue2)}
+#C-RING.hover{width:58px;height:58px;border-color:var(--blue);border-width:1.5px}
+
+/* ─── NAV ─── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  height:74px;padding:0 64px;
+  display:flex;align-items:center;justify-content:space-between;
+  transition:background .4s,border-bottom .4s,backdrop-filter .4s;
+}
+nav.solid{
+  background:rgba(9,9,11,.93);
+  border-bottom:1px solid var(--border);
+  backdrop-filter:blur(20px);
+}
+.n-logo{display:flex;align-items:center;gap:11px;text-decoration:none;cursor:none}
+.n-logo svg{width:28px;height:28px}
+.n-logo-txt{font-family:var(--H);font-size:17px;font-weight:900;letter-spacing:.04em}
+.n-logo-txt em{color:var(--blue);font-style:normal}
+.n-links{
+  position:absolute;left:50%;transform:translateX(-50%);
+  display:flex;gap:42px;list-style:none;
+}
+.n-links a{
+  font-family:var(--H);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+  color:rgba(255,255,255,.55);text-decoration:none;cursor:none;
+  position:relative;transition:color .25s;
+}
+.n-links a::after{
+  content:'';position:absolute;bottom:-4px;left:0;right:0;
+  height:1px;background:var(--blue);
+  transform:scaleX(0);transform-origin:center;transition:transform .3s ease;
+}
+.n-links a:hover{color:var(--white)}
+.n-links a:hover::after{transform:scaleX(1)}
+.n-cta{
+  padding:10px 26px;
+  border:1.5px solid var(--blue);color:var(--white);
+  font-family:var(--H);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  text-decoration:none;cursor:none;
+  position:relative;overflow:hidden;transition:box-shadow .3s,color .3s;
+}
+.n-cta::before{
+  content:'';position:absolute;inset:0;
+  background:var(--blue);
+  transform:scaleX(0);transform-origin:left;transition:transform .35s ease;z-index:-1;
+}
+.n-cta:hover::before{transform:scaleX(1)}
+.n-cta:hover{box-shadow:0 0 32px rgba(63,102,174,.45)}
+
+/* ─── HAMBURGER ─── */
+.n-ham{
+  display:none;
+  flex-direction:column;justify-content:center;gap:5px;
+  width:38px;height:38px;padding:8px;
+  background:none;border:none;cursor:none;
+  position:relative;z-index:1100;
+}
+.n-ham span{
+  display:block;width:22px;height:1.5px;
+  background:var(--white);border-radius:2px;
+  transition:transform .35s ease,opacity .25s ease,width .3s ease;
+  transform-origin:center;
+}
+.n-ham.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.n-ham.open span:nth-child(2){opacity:0;width:0}
+.n-ham.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+
+/* ─── MOBILE MENU OVERLAY ─── */
+#MOB-MENU{
+  position:fixed;inset:0;z-index:1050;
+  background:rgba(9,9,11,.97);
+  backdrop-filter:blur(24px);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+  opacity:0;pointer-events:none;
+  transition:opacity .4s ease;
+}
+#MOB-MENU.open{opacity:1;pointer-events:auto}
+.mob-link{
+  font-family:var(--H);font-size:clamp(28px,7vw,44px);font-weight:900;letter-spacing:-.02em;
+  color:rgba(255,255,255,.55);text-decoration:none;
+  transition:color .25s,transform .25s;
+  transform:translateY(20px);opacity:0;
+}
+#MOB-MENU.open .mob-link{opacity:1;transform:none}
+#MOB-MENU.open .mob-link:nth-child(1){transition:color .25s,transform .6s ease,opacity .6s ease}
+#MOB-MENU.open .mob-link:nth-child(2){transition:color .25s,transform .65s .05s ease,opacity .65s .05s ease}
+#MOB-MENU.open .mob-link:nth-child(3){transition:color .25s,transform .7s .1s ease,opacity .7s .1s ease}
+#MOB-MENU.open .mob-link:nth-child(4){transition:color .25s,transform .75s .15s ease,opacity .75s .15s ease}
+.mob-link:hover{color:var(--white)}
+.mob-divider{width:40px;height:1px;background:var(--border);margin:12px 0}
+.mob-email{
+  font-family:var(--H);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--blue);text-decoration:none;margin-top:8px;
+}
+
+/* ─── HERO ─── */
+#hero{
+  min-height:100vh;
+  display:flex;align-items:center;
+  position:relative;overflow:hidden;
+}
+.h-left{
+  flex:0 0 56%;padding:130px 0 80px 80px;
+  position:relative;z-index:2;
+}
+.h-right{
+  flex:0 0 44%;height:100vh;
+  position:relative;z-index:1;
+}
+#globe-canvas{
+  position:absolute;inset:0;width:100%;height:100%;
+}
+.h-right::before{
+  content:'';position:absolute;left:0;top:0;bottom:0;width:220px;
+  background:linear-gradient(to right,var(--bg),transparent);
+  z-index:2;pointer-events:none;
+}
+.h-tag{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--H);font-size:10px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--blue);margin-bottom:28px;
+  opacity:0;animation:fadeUp .7s .3s ease forwards;
+}
+.h-tag::before{content:'';width:28px;height:1px;background:var(--blue)}
+h1.h-title{
+  font-family:var(--H);
+  font-size:clamp(50px,5.8vw,84px);
+  font-weight:900;line-height:1.06;letter-spacing:-.025em;
+  margin-bottom:4px;
+  opacity:0;animation:fadeUp .8s .5s ease forwards;
+}
+.h-typed-row{
+  font-family:var(--H);
+  font-size:clamp(44px,5.2vw,76px);
+  font-weight:900;line-height:1.06;letter-spacing:-.025em;
+  color:var(--blue);
+  min-height:1.15em;
+  display:flex;align-items:center;
+  margin-bottom:30px;
+  opacity:0;animation:fadeUp .8s .65s ease forwards;
+}
+.t-cursor{
+  display:inline-block;width:3px;height:.82em;
+  background:var(--blue);margin-left:3px;vertical-align:middle;
+  animation:blink .85s step-end infinite;
+}
+@keyframes blink{50%{opacity:0}}
+.h-sub{
+  font-size:15.5px;line-height:1.78;color:rgba(255,255,255,.52);
+  max-width:490px;margin-bottom:48px;
+  opacity:0;animation:fadeUp .8s .8s ease forwards;
+}
+.h-actions{
+  display:flex;align-items:center;gap:24px;
+  opacity:0;animation:fadeUp .8s 1s ease forwards;
+}
+.btn-p{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:15px 34px;
+  background:var(--blue);color:var(--white);
+  font-family:var(--H);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  text-decoration:none;cursor:none;
+  position:relative;overflow:hidden;
+  transition:background .3s,box-shadow .3s,transform .25s;
+}
+.btn-p::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.18),transparent);
+  transform:translateX(-200%);transition:transform .55s ease;
+}
+.btn-p:hover::after{transform:translateX(200%)}
+.btn-p:hover{background:var(--blue2);box-shadow:0 0 44px rgba(63,102,174,.55);transform:translateY(-2px)}
+.btn-p svg{transition:transform .3s}
+.btn-p:hover svg{transform:translateX(5px)}
+.btn-g{
+  font-family:var(--H);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  color:rgba(255,255,255,.45);text-decoration:none;cursor:none;transition:color .25s;
+}
+.btn-g:hover{color:var(--white)}
+.h-scroll{
+  position:absolute;bottom:40px;left:80px;z-index:3;
+  display:flex;align-items:center;gap:12px;
+  opacity:0;animation:fadeUp .7s 1.4s ease forwards;
+}
+.scroll-pipe{
+  width:1px;height:52px;
+  background:linear-gradient(to bottom,transparent,var(--blue));
+  transform-origin:top;animation:pipeAnim 2.2s ease-in-out infinite;
+}
+@keyframes pipeAnim{
+  0%{transform:scaleY(0);opacity:1}50%{transform:scaleY(1);opacity:1}
+  51%{transform-origin:bottom}100%{transform:scaleY(0);opacity:.3}
+}
+.scroll-lbl{
+  font-family:var(--H);font-size:9px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;
+  color:rgba(255,255,255,.28);writing-mode:vertical-rl;
+}
+#hero::before{
+  content:'';position:absolute;inset:0;z-index:0;
+  background:
+    radial-gradient(ellipse 70% 60% at 75% 45%,rgba(63,102,174,.1) 0%,transparent 65%),
+    radial-gradient(ellipse 40% 50% at 10% 80%,rgba(63,102,174,.06) 0%,transparent 60%);
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+/* ─── MARQUEE ─── */
+.mq{
+  overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+  background:var(--bg2);padding:13px 0;
+}
+.mq-inner{display:flex;animation:mq 32s linear infinite}
+.mq-item{
+  display:inline-flex;align-items:center;gap:18px;
+  padding:0 30px;white-space:nowrap;flex-shrink:0;
+  font-family:var(--H);font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:rgba(255,255,255,.22);
+}
+.mq-dot{width:4px;height:4px;background:var(--blue);border-radius:50%;opacity:.6}
+@keyframes mq{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ─── ABOUT / STATS ─── */
+#about{
+  padding:108px 80px;
+  display:grid;grid-template-columns:1fr 1.35fr;gap:88px;align-items:center;
+  border-bottom:1px solid var(--border);
+}
+.sec-lbl{
+  display:inline-flex;align-items:center;gap:12px;
+  font-family:var(--H);font-size:10px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--blue);margin-bottom:20px;
+}
+.sec-lbl::before{content:'';width:22px;height:1px;background:var(--blue)}
+.about-left h2{
+  font-family:var(--H);
+  font-size:clamp(30px,3vw,46px);
+  font-weight:900;letter-spacing:-.02em;line-height:1.18;
+  margin-bottom:22px;
+}
+.about-left h2 span{color:var(--blue)}
+.about-left p{
+  font-size:15px;line-height:1.82;color:rgba(255,255,255,.48);max-width:420px;
+}
+.stats-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:1px;background:var(--border);
+  border:1px solid var(--border);
+}
+.s-box{
+  background:var(--bg);padding:40px 36px;
+  transition:background .3s ease;cursor:default;
+}
+.s-box:hover{background:rgba(63,102,174,.06)}
+.s-num{
+  font-family:var(--H);font-size:58px;font-weight:900;
+  line-height:1;letter-spacing:-.035em;
+  margin-bottom:9px;display:flex;align-items:baseline;gap:2px;
+}
+.s-num .cnt{color:var(--white)}
+.s-num .sfx{color:var(--blue);font-size:44px}
+.s-lbl{
+  font-family:var(--H);font-size:10px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;
+  color:rgba(255,255,255,.3);
+}
+
+/* ─── SERVICES ─── */
+#services{padding:108px 80px;border-bottom:1px solid var(--border)}
+.svc-head{margin-bottom:60px}
+.svc-head h2{
+  font-family:var(--H);
+  font-size:clamp(30px,3.2vw,50px);
+  font-weight:900;letter-spacing:-.022em;line-height:1.15;
+}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.svc-card{
+  background:var(--bg2);border:1px solid var(--border);
+  padding:50px 46px;position:relative;overflow:hidden;
+  cursor:none;transition:border-color .3s,box-shadow .3s;
+  transform-style:preserve-3d;
+}
+.svc-card::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(63,102,174,.12) 0%,transparent 55%);
+  opacity:0;transition:opacity .35s;pointer-events:none;
+}
+.svc-card:hover{border-color:rgba(63,102,174,.38);box-shadow:0 0 60px rgba(63,102,174,.08)}
+.svc-card:hover::before{opacity:1}
+.svc-n{
+  font-family:var(--H);font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--blue);display:block;margin-bottom:22px;
+}
+.svc-ico{width:46px;height:46px;margin-bottom:22px;color:var(--blue)}
+.svc-card h3{
+  font-family:var(--H);font-size:23px;font-weight:800;letter-spacing:-.01em;line-height:1.22;
+  margin-bottom:14px;
+}
+.svc-card p{font-size:14px;line-height:1.78;color:rgba(255,255,255,.42)}
+.svc-tag{
+  display:inline-flex;align-items:center;gap:7px;
+  margin-top:22px;padding:6px 14px;
+  border:1px solid rgba(63,102,174,.28);
+  font-family:var(--H);font-size:9px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--blue);
+}
+.svc-arrow{
+  position:absolute;right:46px;bottom:46px;
+  color:var(--blue);opacity:.45;
+  transition:opacity .3s,transform .3s;
+}
+.svc-card:hover .svc-arrow{opacity:1;transform:translate(5px,-5px)}
+
+/* ─── PROCESS ─── */
+#process{
+  padding:108px 80px;
+  border-bottom:1px solid var(--border);
+  background:var(--bg2);
+}
+.process-head{margin-bottom:72px}
+.process-head h2{
+  font-family:var(--H);
+  font-size:clamp(30px,3.2vw,50px);
+  font-weight:900;letter-spacing:-.022em;line-height:1.15;
+}
+.process-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:0;position:relative;
+}
+/* connecting line */
+.process-grid::before{
+  content:'';position:absolute;
+  top:28px;left:calc(25% / 2);right:calc(25% / 2);
+  height:1px;background:linear-gradient(90deg,var(--blue),rgba(63,102,174,.2),var(--blue));
+  opacity:.25;
+}
+.process-step{
+  padding:0 32px 0 0;position:relative;
+}
+.process-step:last-child{padding-right:0}
+.ps-num{
+  width:56px;height:56px;
+  border:1.5px solid rgba(63,102,174,.35);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--H);font-size:14px;font-weight:900;letter-spacing:.06em;
+  color:var(--blue);
+  background:var(--bg2);
+  margin-bottom:28px;
+  position:relative;z-index:1;
+  transition:border-color .3s,background .3s;
+}
+.process-step:hover .ps-num{
+  border-color:var(--blue);
+  background:rgba(63,102,174,.08);
+}
+.ps-title{
+  font-family:var(--H);font-size:16px;font-weight:800;letter-spacing:-.01em;
+  margin-bottom:12px;color:var(--white);
+}
+.ps-body{
+  font-size:13.5px;line-height:1.78;color:rgba(255,255,255,.42);
+}
+
+/* ─── CTA ─── */
+#cta{
+  padding:112px 80px;text-align:center;
+  background:var(--bg);
+  border-bottom:1px solid var(--border);
+  position:relative;overflow:hidden;
+}
+.cta-glow{
+  position:absolute;top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  width:700px;height:400px;
+  background:radial-gradient(ellipse,rgba(63,102,174,.13) 0%,transparent 68%);
+  pointer-events:none;
+}
+.cta-grid{
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(63,102,174,.04) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(63,102,174,.04) 1px,transparent 1px);
+  background-size:70px 70px;
+  mask-image:radial-gradient(ellipse 90% 90% at 50% 50%,black 0%,transparent 100%);
+  pointer-events:none;
+}
+#cta h2{
+  font-family:var(--H);
+  font-size:clamp(34px,4.5vw,66px);
+  font-weight:900;letter-spacing:-.028em;line-height:1.1;
+  max-width:740px;margin:0 auto 18px;position:relative;z-index:1;
+}
+#cta p{
+  font-size:15px;color:rgba(255,255,255,.42);
+  margin-bottom:44px;position:relative;z-index:1;
+}
+
+/* ─── FOOTER ─── */
+footer{padding:68px 80px 38px;border-top:1px solid var(--border)}
+.f-top{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;
+  gap:60px;padding-bottom:56px;
+  border-bottom:1px solid var(--border);margin-bottom:30px;
+}
+.f-brand-logo{
+  display:flex;align-items:center;gap:10px;
+  text-decoration:none;cursor:none;margin-bottom:16px;
+}
+.f-tagline{
+  font-size:13px;line-height:1.72;color:rgba(255,255,255,.33);
+  max-width:240px;margin-bottom:24px;
+}
+.f-email{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--H);font-size:11px;font-weight:600;letter-spacing:.05em;
+  color:var(--blue);text-decoration:none;cursor:none;
+  transition:color .25s;
+}
+.f-email:hover{color:var(--blue2)}
+.f-col h5{
+  font-family:var(--H);font-size:9px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;
+  color:rgba(255,255,255,.22);margin-bottom:20px;
+}
+.f-col ul{list-style:none}
+.f-col li{margin-bottom:12px}
+.f-col a{
+  font-size:13px;color:rgba(255,255,255,.48);
+  text-decoration:none;cursor:none;transition:color .25s;
+}
+.f-col a:hover{color:var(--white)}
+.f-bottom{display:flex;justify-content:space-between;align-items:center}
+.f-copy{font-size:12px;color:rgba(255,255,255,.2)}
+.f-live{
+  display:flex;align-items:center;gap:8px;
+  font-family:var(--H);font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+  color:rgba(255,255,255,.2);
+}
+.live-dot{
+  width:6px;height:6px;background:#22c55e;border-radius:50%;
+  animation:liveAnim 2s infinite;
+}
+@keyframes liveAnim{
+  0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}
+  50%{box-shadow:0 0 0 5px rgba(34,197,94,0)}
+}
+
+/* ─── REVEAL ─── */
+.rv{opacity:0;transform:translateY(38px);transition:opacity .75s ease,transform .75s ease}
+.rv.on{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+
+/* ─── TOAST ─── */
+.toast{
+  position:fixed;bottom:28px;left:50%;
+  transform:translateX(-50%) translateY(14px);
+  background:var(--blue);color:white;
+  font-family:var(--H);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  padding:12px 28px;opacity:0;pointer-events:none;z-index:9000;
+  transition:opacity .3s,transform .3s;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+.f-bottom-right{display:flex;align-items:center;gap:28px}
+.f-pp-link{
+  font-family:var(--H);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  color:rgba(255,255,255,.28);text-decoration:none;cursor:none;
+  transition:color .25s;border-bottom:1px solid transparent;
+}
+.f-pp-link:hover{color:var(--blue);border-bottom-color:var(--blue)}
+
+/* ─── PRIVACY OVERLAY ─── */
+#PP{position:fixed;inset:0;z-index:8000;display:flex;align-items:stretch;pointer-events:none}
+#PP.open{pointer-events:auto}
+.pp-backdrop{
+  position:absolute;inset:0;background:rgba(5,5,7,.82);
+  backdrop-filter:blur(8px);opacity:0;transition:opacity .45s ease;cursor:none;
+}
+#PP.open .pp-backdrop{opacity:1}
+.pp-panel{
+  position:absolute;right:0;top:0;bottom:0;
+  width:min(780px,100%);background:var(--bg2);
+  border-left:1px solid var(--border);
+  display:flex;flex-direction:column;
+  transform:translateX(100%);transition:transform .55s cubic-bezier(.22,1,.36,1);
+  overflow:hidden;
+}
+#PP.open .pp-panel{transform:translateX(0)}
+.pp-header{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:28px 48px;border-bottom:1px solid var(--border);
+  background:var(--bg);flex-shrink:0;
+}
+.pp-header-left{display:flex;align-items:center;gap:14px}
+.pp-brand{display:block;font-family:var(--H);font-size:14px;font-weight:800;letter-spacing:.03em;color:var(--white)}
+.pp-doc-label{display:block;font-family:var(--H);font-size:9px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin-top:2px}
+.pp-close{
+  width:40px;height:40px;border-radius:50%;
+  background:transparent;border:1px solid var(--border);
+  color:rgba(255,255,255,.55);cursor:none;
+  display:flex;align-items:center;justify-content:center;
+  transition:border-color .25s,color .25s,background .25s;
+}
+.pp-close:hover{border-color:var(--blue);color:var(--white);background:rgba(63,102,174,.12)}
+.pp-body{overflow-y:auto;padding:48px;flex:1;scrollbar-width:thin;scrollbar-color:rgba(63,102,174,.3) transparent}
+.pp-body::-webkit-scrollbar{width:4px}
+.pp-body::-webkit-scrollbar-thumb{background:rgba(63,102,174,.3);border-radius:2px}
+.pp-meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.pp-badge{
+  padding:5px 12px;border:1px solid var(--border);
+  font-family:var(--H);font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:rgba(255,255,255,.35);
+}
+.pp-intro{
+  font-size:14.5px;line-height:1.82;color:rgba(255,255,255,.55);
+  border-left:2px solid var(--blue);padding-left:20px;margin-bottom:44px;
+}
+.pp-section{margin-bottom:40px}
+.pp-section h3{
+  display:flex;align-items:center;gap:14px;
+  font-family:var(--H);font-size:15px;font-weight:800;letter-spacing:-.01em;
+  margin-bottom:14px;color:var(--white);
+}
+.pp-num{font-family:var(--H);font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--blue);opacity:.8;flex-shrink:0}
+.pp-section p{font-size:13.5px;line-height:1.82;color:rgba(255,255,255,.48);margin-bottom:12px}
+.pp-section ul{list-style:none;padding:0;margin:12px 0;display:flex;flex-direction:column;gap:9px}
+.pp-section li{font-size:13.5px;line-height:1.78;color:rgba(255,255,255,.45);padding-left:20px;position:relative}
+.pp-section li::before{content:'';position:absolute;left:0;top:9px;width:5px;height:1px;background:var(--blue)}
+.pp-section strong{color:rgba(255,255,255,.7);font-weight:600}
+.pp-contact{margin-top:18px;border:1px solid var(--border);background:rgba(63,102,174,.04);padding:22px 24px;display:flex;flex-direction:column;gap:14px}
+.pp-contact-row{display:flex;align-items:flex-start;gap:12px;font-size:13px;color:rgba(255,255,255,.5)}
+.pp-contact-row svg{flex-shrink:0;color:var(--blue);margin-top:1px}
+.pp-contact-row a{color:var(--blue);text-decoration:none;cursor:none}
+.pp-contact-row a:hover{color:var(--blue2);text-decoration:underline}
+.pp-footer-note{margin-top:48px;padding:20px 24px;border:1px solid var(--border);font-size:12px;line-height:1.72;color:rgba(255,255,255,.28);font-style:italic}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:1024px){
+  nav{padding:0 36px}
+  .n-links{display:none}
+  .n-ham{display:flex}
+  .n-cta{display:none}
+  .h-left{flex:none;width:100%;padding:130px 36px 48px}
+  .h-right{flex:none;width:100%;height:55vw;min-height:320px}
+  #hero{flex-direction:column}
+  #about{padding:80px 36px;grid-template-columns:1fr;gap:48px}
+  #services{padding:80px 36px}
+  .svc-grid{grid-template-columns:1fr}
+  #process{padding:80px 36px}
+  .process-grid{grid-template-columns:1fr 1fr;gap:48px}
+  .process-grid::before{display:none}
+  #cta{padding:80px 36px}
+  footer{padding:56px 36px 32px}
+  .f-top{grid-template-columns:1fr 1fr;gap:40px}
+  .h-scroll{left:36px}
+}
+@media(max-width:600px){
+  .h-left{padding:120px 24px 40px}
+  .stats-grid{grid-template-columns:1fr}
+  .process-grid{grid-template-columns:1fr}
+  .f-top{grid-template-columns:1fr}
+  .f-bottom{flex-direction:column;gap:12px;text-align:center}
+  body{cursor:auto}
+  #C-DOT,#C-RING,#C-GLOW{display:none}
+}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ── SCROLL PROGRESS ── -->
+<div id="PROGRESS" aria-hidden="true"><div id="PROGRESS-FILL"></div></div>
+
+<!-- ── PRELOADER ── -->
+<div id="PL" role="status" aria-label="Loading">
+  <div class="pl-logo">
+    <svg viewBox="0 0 80 80" fill="none">
+      <circle cx="40" cy="40" r="36" stroke="#3f66ae" stroke-width="2.5"/>
+      <circle cx="40" cy="40" r="36" stroke="#3f66ae" stroke-width="2.5" stroke-dasharray="226" stroke-dashoffset="226">
+        <animate attributeName="stroke-dashoffset" from="226" to="0" dur="1s" begin=".3s" fill="freeze" calcMode="ease"/>
+      </circle>
+      <path d="M40 16 L48 56 L40 47 L32 56 Z" fill="white"/>
+      <path d="M40 16 L48 56 L40 47" fill="rgba(63,102,174,.55)"/>
+    </svg>
+    <div class="pl-name">
+      <span class="pl-name-main">COMPASS</span>
+      <span class="pl-name-sub">Marketing Solutions</span>
+    </div>
+  </div>
+  <div class="pl-bar"><div class="pl-bar-fill"></div></div>
+  <div class="pl-tag">Dubai · UAE</div>
+</div>
+
+<!-- ── CURSOR ── -->
+<div id="C-DOT" aria-hidden="true"></div>
+<div id="C-RING" aria-hidden="true"></div>
+<div id="C-GLOW" aria-hidden="true"></div>
+
+<!-- ── MOBILE MENU ── -->
+<div id="MOB-MENU" role="dialog" aria-label="Navigation menu" aria-hidden="true">
+  <a class="mob-link" href="#about" id="mobAbout">About</a>
+  <a class="mob-link" href="#services" id="mobServices">Services</a>
+  <a class="mob-link" href="#process" id="mobProcess">Process</a>
+  <a class="mob-link" href="#footer" id="mobContact">Contact</a>
+  <div class="mob-divider"></div>
+  <a class="mob-email" href="mailto:hello@compassmarketingsolutions.ae">hello@compassmarketingsolutions.ae</a>
+</div>
+
+<!-- ── NAV ── -->
+<nav id="NAV" role="navigation" aria-label="Main navigation">
+  <a href="#hero" class="n-logo" aria-label="Compass Marketing Solutions — Home">
+    <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+      <circle cx="20" cy="20" r="18" stroke="white" stroke-width="2"/>
+      <path d="M20 8 L26 28 L20 23 L14 28 Z" fill="white"/>
+      <path d="M20 8 L26 28 L20 23" fill="rgba(63,102,174,.5)"/>
+    </svg>
+    <span class="n-logo-txt">Compass<em>.</em></span>
+  </a>
+  <ul class="n-links" role="list">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#footer">Contact</a></li>
+  </ul>
+  <a class="n-cta" href="mailto:hello@compassmarketingsolutions.ae">Get in Touch</a>
+  <button class="n-ham" id="HAM" aria-label="Open menu" aria-expanded="false" aria-controls="MOB-MENU">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ── HERO ── -->
+<main id="main">
+<section id="hero" aria-label="Hero">
+  <div class="h-left">
+    <div class="h-tag">Dubai, UAE &nbsp;·&nbsp; Est. 2023</div>
+    <h1 class="h-title">We Engineer</h1>
+    <div class="h-typed-row" aria-live="polite" aria-atomic="true">
+      <span id="TXT"></span><span class="t-cursor" aria-hidden="true"></span>
+    </div>
+    <p class="h-sub">From real estate investment campaigns to e-commerce growth systems and automotive showrooms — we turn behavioral psychology and data into revenue.</p>
+    <div class="h-actions">
+      <a href="mailto:hello@compassmarketingsolutions.ae" class="btn-p">
+        Get in Touch
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#services" class="btn-g">View Services &nbsp;→</a>
+    </div>
+    <div class="h-scroll" aria-hidden="true">
+      <div class="scroll-pipe"></div>
+      <span class="scroll-lbl">Scroll</span>
+    </div>
+  </div>
+  <div class="h-right" aria-hidden="true">
+    <canvas id="globe-canvas"></canvas>
+  </div>
+</section>
+
+<!-- ── MARQUEE ── -->
+<div class="mq" aria-hidden="true">
+  <div class="mq-inner">
+    <span class="mq-item">Real Estate Marketing <span class="mq-dot"></span></span>
+    <span class="mq-item">E-Commerce Growth <span class="mq-dot"></span></span>
+    <span class="mq-item">Car Showrooms <span class="mq-dot"></span></span>
+    <span class="mq-item">Corporate Services <span class="mq-dot"></span></span>
+    <span class="mq-item">Decision Engineering <span class="mq-dot"></span></span>
+    <span class="mq-item">Dubai · UAE <span class="mq-dot"></span></span>
+    <span class="mq-item">Behavioral Marketing <span class="mq-dot"></span></span>
+    <span class="mq-item">High-Conversion Systems <span class="mq-dot"></span></span>
+    <span class="mq-item">Real Estate Marketing <span class="mq-dot"></span></span>
+    <span class="mq-item">E-Commerce Growth <span class="mq-dot"></span></span>
+    <span class="mq-item">Car Showrooms <span class="mq-dot"></span></span>
+    <span class="mq-item">Corporate Services <span class="mq-dot"></span></span>
+    <span class="mq-item">Decision Engineering <span class="mq-dot"></span></span>
+    <span class="mq-item">Dubai · UAE <span class="mq-dot"></span></span>
+    <span class="mq-item">Behavioral Marketing <span class="mq-dot"></span></span>
+    <span class="mq-item">High-Conversion Systems <span class="mq-dot"></span></span>
+  </div>
+</div>
+
+<!-- ── ABOUT / STATS ── -->
+<section id="about" aria-labelledby="about-heading">
+  <div class="about-left rv">
+    <div class="sec-lbl">Who We Are</div>
+    <h2 id="about-heading">Built for businesses<br/>that want results,<br/>not just <span>reports.</span></h2>
+    <p>Compass Marketing Solutions is a full-service marketing agency based in Dubai. We serve clients across real estate, e-commerce, automotive, and corporate services — engineering decisions that drive real revenue.</p>
+  </div>
+  <div class="stats-grid rv d2">
+    <div class="s-box">
+      <div class="s-num"><span class="cnt" data-to="2">0</span><span class="sfx">+</span></div>
+      <div class="s-lbl">Years in Operation</div>
+    </div>
+    <div class="s-box">
+      <div class="s-num"><span class="cnt" data-to="4">0</span></div>
+      <div class="s-lbl">Industries Served</div>
+    </div>
+    <div class="s-box">
+      <div class="s-num"><span class="cnt" data-to="40">0</span><span class="sfx">+</span></div>
+      <div class="s-lbl">Active Clients</div>
+    </div>
+    <div class="s-box">
+      <div class="s-num"><span class="cnt" data-to="120">0</span><span class="sfx">+</span></div>
+      <div class="s-lbl">Campaigns Delivered</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES ── -->
+<section id="services" aria-labelledby="services-heading">
+  <div class="svc-head rv">
+    <div class="sec-lbl">What We Do</div>
+    <h2 id="services-heading">Four Industries.<br/>One Decision Engine.</h2>
+  </div>
+  <div class="svc-grid">
+
+    <div class="svc-card rv" data-tilt>
+      <span class="svc-n">01</span>
+      <svg class="svc-ico" viewBox="0 0 46 46" fill="none" aria-hidden="true">
+        <path d="M7 38 L7 20 L23 8 L39 20 L39 38" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <rect x="17" y="27" width="12" height="11" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M14 21 L23 15 L32 21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <h3>Real Estate Marketing</h3>
+      <p>Investment campaign architecture for developers and brokers. Off-plan launches, HNWI acquisition, and investor-facing content — built on behavioral economics, not guesswork.</p>
+      <div class="svc-tag">
+        <svg width="8" height="8" viewBox="0 0 8 8" fill="currentColor" aria-hidden="true"><circle cx="4" cy="4" r="4"/></svg>
+        Dubai &amp; UAE Market
+      </div>
+      <span class="svc-arrow" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </span>
+    </div>
+
+    <div class="svc-card rv d1" data-tilt>
+      <span class="svc-n">02</span>
+      <svg class="svc-ico" viewBox="0 0 46 46" fill="none" aria-hidden="true">
+        <rect x="6" y="10" width="34" height="26" rx="2" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M6 17h34" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M14 25h8M27 25h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M14 31h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M30 38 L32 41 M16 38 L14 41" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <h3>E-Commerce</h3>
+      <p>Full-funnel performance marketing for online stores. Conversion-optimized ad systems, product positioning, retargeting flows, and creative that turns browsers into buyers at scale.</p>
+      <div class="svc-tag">
+        <svg width="8" height="8" viewBox="0 0 8 8" fill="currentColor" aria-hidden="true"><circle cx="4" cy="4" r="4"/></svg>
+        Meta · TikTok · Google
+      </div>
+      <span class="svc-arrow" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </span>
+    </div>
+
+    <div class="svc-card rv d2" data-tilt>
+      <span class="svc-n">03</span>
+      <svg class="svc-ico" viewBox="0 0 46 46" fill="none" aria-hidden="true">
+        <path d="M8 30 L10 22 L15 17 L31 17 L36 22 L38 30" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M5 30h36" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="14" cy="33" r="3" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="32" cy="33" r="3" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M17 33h12" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M20 22h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <h3>Car Showrooms</h3>
+      <p>Automotive marketing built on status, desire, and urgency. From social content and test-drive campaigns to lead generation systems that put the right buyer in front of the right vehicle.</p>
+      <div class="svc-tag">
+        <svg width="8" height="8" viewBox="0 0 8 8" fill="currentColor" aria-hidden="true"><circle cx="4" cy="4" r="4"/></svg>
+        Lead Gen &amp; Brand
+      </div>
+      <span class="svc-arrow" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </span>
+    </div>
+
+    <div class="svc-card rv d3" data-tilt>
+      <span class="svc-n">04</span>
+      <svg class="svc-ico" viewBox="0 0 46 46" fill="none" aria-hidden="true">
+        <rect x="8" y="12" width="30" height="22" rx="2" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M16 12V8 M30 12V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M14 21h18M14 27h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M36 20 L40 14 M36 26 L40 32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <h3>Corporate Services</h3>
+      <p>Authority-building marketing for professional service firms. LinkedIn positioning, thought leadership content, and B2B demand generation that earns trust before asking for the sale.</p>
+      <div class="svc-tag">
+        <svg width="8" height="8" viewBox="0 0 8 8" fill="currentColor" aria-hidden="true"><circle cx="4" cy="4" r="4"/></svg>
+        B2B Authority
+      </div>
+      <span class="svc-arrow" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── HOW WE WORK ── -->
+<section id="process" aria-labelledby="process-heading">
+  <div class="process-head rv">
+    <div class="sec-lbl">How We Work</div>
+    <h2 id="process-heading">A system built for<br/>measurable outcomes.</h2>
+  </div>
+  <div class="process-grid">
+    <div class="process-step rv">
+      <div class="ps-num">01</div>
+      <div class="ps-title">Discover</div>
+      <p class="ps-body">We audit your market position, competitors, and audience psychology to understand exactly where the opportunity lies.</p>
+    </div>
+    <div class="process-step rv d1">
+      <div class="ps-num">02</div>
+      <div class="ps-title">Strategise</div>
+      <p class="ps-body">We build a campaign architecture grounded in behavioral data — every creative decision has a reason tied to conversion.</p>
+    </div>
+    <div class="process-step rv d2">
+      <div class="ps-num">03</div>
+      <div class="ps-title">Execute</div>
+      <p class="ps-body">We deploy across the right channels, monitor performance in real time, and iterate fast to maximise every dirham spent.</p>
+    </div>
+    <div class="process-step rv d3">
+      <div class="ps-num">04</div>
+      <div class="ps-title">Scale</div>
+      <p class="ps-body">We double down on what works, cut what doesn't, and build compounding growth systems that get stronger over time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section id="cta" aria-labelledby="cta-heading">
+  <div class="cta-glow" aria-hidden="true"></div>
+  <div class="cta-grid" aria-hidden="true"></div>
+  <h2 id="cta-heading" class="rv">Ready to engineer<br/>your next campaign?</h2>
+  <p class="rv d1">We work with businesses that want to grow. Let's talk about yours.</p>
+  <a href="mailto:hello@compassmarketingsolutions.ae" class="btn-p rv d2" style="position:relative;z-index:1">
+    Get in Touch
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+</section>
+</main>
+
+<!-- ── FOOTER ── -->
+<footer id="footer">
+  <div class="f-top">
+    <div>
+      <a class="f-brand-logo" href="#hero" aria-label="Compass — back to top">
+        <svg width="26" height="26" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="white" stroke-width="2"/>
+          <path d="M20 8 L26 28 L20 23 L14 28 Z" fill="white"/>
+          <path d="M20 8 L26 28 L20 23" fill="rgba(63,102,174,.5)"/>
+        </svg>
+        <span style="font-family:var(--H);font-weight:900;font-size:16px;letter-spacing:.04em">Compass<em style="color:var(--blue);font-style:normal">.</em></span>
+      </a>
+      <p class="f-tagline">Full-service marketing agency. Dubai, UAE.<br/>Real People, Real Solutions.</p>
+      <a id="emailLink" class="f-email" href="mailto:hello@compassmarketingsolutions.ae" aria-label="Copy email address">
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><rect x="1" y="2.5" width="10" height="7" rx="1" stroke="currentColor" stroke-width="1.1"/><path d="M1 3.5l5 3.5 5-3.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+        hello@compassmarketingsolutions.ae
+      </a>
+    </div>
+    <div class="f-col">
+      <h5>Services</h5>
+      <ul role="list">
+        <li><a href="#services">Real Estate Marketing</a></li>
+        <li><a href="#services">E-Commerce</a></li>
+        <li><a href="#services">Car Showrooms</a></li>
+        <li><a href="#services">Corporate Services</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h5>Company</h5>
+      <ul role="list">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#cta">Work With Us</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h5>Connect</h5>
+      <ul role="list">
+        <li><a href="mailto:hello@compassmarketingsolutions.ae">Email</a></li>
+        <li><a href="#" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="#" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="f-bottom">
+    <span class="f-copy">© 2025 Compass Marketing Solutions LLC · Dubai, UAE · All rights reserved.</span>
+    <div class="f-bottom-right">
+      <a href="#" id="privacyBtn" class="f-pp-link">Privacy Policy</a>
+      <div class="f-live" aria-label="Currently operating in Dubai"><div class="live-dot"></div>Operating in Dubai</div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="TOAST" role="status" aria-live="polite">Email copied ✓</div>
+
+<!-- ── PRIVACY POLICY OVERLAY ── -->
+<div id="PP" aria-hidden="true">
+  <div class="pp-backdrop"></div>
+  <div class="pp-panel" role="dialog" aria-label="Privacy Policy" aria-modal="true">
+    <div class="pp-header">
+      <div class="pp-header-left">
+        <svg width="22" height="22" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="#3f66ae" stroke-width="2"/>
+          <path d="M20 8 L26 28 L20 23 L14 28 Z" fill="white"/>
+          <path d="M20 8 L26 28 L20 23" fill="rgba(63,102,174,.5)"/>
+        </svg>
+        <div>
+          <span class="pp-brand">Compass Marketing Solutions</span>
+          <span class="pp-doc-label">Privacy Policy</span>
+        </div>
+      </div>
+      <button class="pp-close" id="ppClose" aria-label="Close privacy policy">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 2l14 14M16 2L2 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <div class="pp-body">
+      <div class="pp-meta">
+        <span class="pp-badge">Last Updated: 30 March 2025</span>
+        <span class="pp-badge">Effective: 30 March 2025</span>
+        <span class="pp-badge">Jurisdiction: Dubai, UAE</span>
+      </div>
+
+      <p class="pp-intro">Compass Marketing Solutions LLC ("Compass", "we", "our", or "us") is committed to protecting the privacy and personal data of our clients, prospects, and website visitors. This Privacy Policy explains how we collect, use, store, and protect your information in accordance with applicable UAE data protection laws, including Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (PDPL).</p>
+
+      <div class="pp-section">
+        <h3><span class="pp-num">01</span> Information We Collect</h3>
+        <p>We collect personal information only when necessary to provide our services or communicate with you. This may include:</p>
+        <ul>
+          <li><strong>Contact Information</strong> — name, email address, phone number, company name, and job title when you contact us, submit an inquiry, or enter into a service agreement.</li>
+          <li><strong>Business Information</strong> — details about your business, marketing goals, budget, and campaign requirements provided during onboarding or client engagements.</li>
+          <li><strong>Technical Data</strong> — IP address, browser type, device information, and usage data collected automatically when you visit our website through cookies and similar technologies.</li>
+          <li><strong>Communication Records</strong> — emails, messages, and correspondence exchanged with our team.</li>
+          <li><strong>Financial Information</strong> — invoicing and payment details necessary to process transactions, handled through secure third-party payment processors.</li>
+        </ul>
+      </div>
+
+      <div class="pp-section">
+        <h3><span class="pp-num">02</span> How We Use Your Information</h3>
+        <p>Your information is used exclusively to deliver and improve our services. Specifically, we use it to:</p>
+        <ul>
+          <li>Provide, manage, and deliver marketing services as agreed in client contracts.</li>
+          <li>Communicate with you regarding projects, proposals, invoices, and updates.</li>
+          <li>Send marketing communications and newsletters where you have opted in.</li>
+          <li>Analyse website performance and user behaviour to improve our digital presence.</li>
+          <li>Comply with legal obligations under UAE law.</li>
+          <li>Protect our legitimate business interests, including fraud prevention and security.</li>
+        </ul>
+      </div>
+
+      <div class="pp-section">
+        <h3><span class="pp-num">03</span> Legal Basis for Processing</h3>
+        <p>We process your personal data on the following legal grounds under UAE PDPL:</p>
+        <ul>
+          <li><strong>Contractual Necessity</strong> — processing required to fulfil a service agreement with you.</li>
+          <li><strong>Consent</strong> — where you have explicitly opted in to receive marketing communications.</li>
+          <li><strong>Legitimate Interests</strong> — for analytics, service improvement, and business development, balanced against your rights.</li>
+          <li><strong>Legal Obligation</strong> — where processing is required to comply with applicable law.</li>
+        </ul>
+      </div>
+
+      <div class="pp-section">
+        <h3><span class="pp-num">04</span> Data Sharing &amp; Third Parties</h3>
+        <p>We do not sell, rent, or trade your personal data. We may share data with trusted third parties solely to operate our business:</p>
+        <ul>
+          <li><strong>Service Providers</strong> — advertising platforms (Meta, Google, TikTok), CRM tools, email providers, and analytics platforms used to deliver client campaigns. These parties process data on our behalf under appropriate agreements.</li>
+          <li><strong>Professional Advisors</strong> — legal, accounting, and compliance professionals under strict confidentiality obligations.</li>
+          <li><strong>Regulatory Authorities</strong> — when required by UAE law, court order, or government authority.</li>
+          <li><strong>Business Transfers</strong> — in the event of a merger, acquisition, or sale of assets, your data may transfer as part of that transaction.</li>
+        </ul>
+      </div>
+
+      <div class="pp-section">
+        <h3><span class="pp-num">05</span> Cookies &amp; Tracking Technologies</h3>
+        <p>Our website uses cookies and similar technologies to enhance your experience and analyse site performance. These include:</p>
+        <ul>
+          <li><strong>Essential Cookies</strong> — necessary for the website to function. These cannot be disabled.</li>
+          <li><strong>Analytics Cookies</strong> — help us understand how visitors interact with our site (e.g., Google Analytics).</li>
+          <li><strong>Marketing Cookies</strong> — used to deliver relevant advertising across platforms.</li>
+        </ul>
+        <p>You may control cookie preferences through your browser settings. Disabling certain cookies may affect website functionality.</p>
+      </div>
+
+      <div class="pp-section">
+        <h3><span class="pp-num">06</span> Data Retention</h3>
+        <p>We retain your personal data only for as long as necessary to fulfil the purposes outlined in this policy, unless a longer retention period is required by law. Specifically:</p>
+        <ul>
+          <li>Client data is retained for the duration of the service agreement plus a minimum of 5 years for legal and financial compliance.</li>
+          <li>Prospect and marketing inquiry data is retained for up to 24 months from last contact.</li>
+          <li>Website analytics data is retained for up to 26 months.</li>
+        </ul>
+        <p>When data is no longer needed, we securely delete or anonymise it.</p>
+      </div>
+
+      <div class="pp-section">
+        <h3><span class="pp-num">07</span> Data Security</h3>
+        <p>We implement appropriate technical and organisational measures to protect your personal data against unauthorised access, alteration, disclosure, or destruction. These measures include encrypted communications (SSL/TLS), access controls, secure cloud storage, and regular security reviews. While we take data security seriously, no method of transmission over the internet is 100% secure.</p>
+      </div>
+
+      <div class="pp-section">
+        <h3><span class="pp-num">08</span> International Data Transfers</h3>
+        <p>As a Dubai-based agency working with international platforms and clients, your data may be transferred to and processed in countries outside the UAE. Where such transfers occur, we ensure appropriate safeguards are in place, including standard contractual clauses or equivalent protections recognised under UAE PDPL.</p>
+      </div>
+
+      <div class="pp-section">
+        <h3><span class="pp-num">09</span> Your Rights</h3>
+        <p>Under applicable UAE data protection law, you have the right to:</p>
+        <ul>
+          <li><strong>Access</strong> — request a copy of the personal data we hold about you.</li>
+          <li><strong>Correction</strong> — request that inaccurate or incomplete data be corrected.</li>
+          <li><strong>Deletion</strong> — request erasure of your data where there is no legitimate basis for continued processing.</li>
+          <li><strong>Restriction</strong> — request that we limit the processing of your data in certain circumstances.</li>
+          <li><strong>Objection</strong> — object to processing based on legitimate interests.</li>
+          <li><strong>Withdrawal of Consent</strong> — where processing is based on consent, you may withdraw it at any time without affecting the lawfulness of prior processing.</li>
+          <li><strong>Data Portability</strong> — receive your data in a structured, commonly used format.</li>
+        </ul>
+        <p>To exercise any of these rights, please contact us at the details below. We will respond within 30 days.</p>
+      </div>
+
+      <div class="pp-section">
+        <h3><span class="pp-num">10</span> Children's Privacy</h3>
+        <p>Our services are not directed at individuals under the age of 18. We do not knowingly collect personal data from minors. If we become aware that a minor has provided us with personal information, we will take immediate steps to delete it.</p>
+      </div>
+
+      <div class="pp-section">
+        <h3><span class="pp-num">11</span> Changes to This Policy</h3>
+        <p>We may update this Privacy Policy from time to time to reflect changes in our practices or applicable law. We will notify you of material changes by updating the "Last Updated" date at the top of this document. Continued use of our website or services after any changes constitutes your acceptance of the updated policy.</p>
+      </div>
+
+      <div class="pp-section">
+        <h3><span class="pp-num">12</span> Contact Us</h3>
+        <p>For privacy-related queries, data subject requests, or concerns about how we handle your personal data, please contact us:</p>
+        <div class="pp-contact">
+          <div class="pp-contact-row">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><rect x="1" y="2.5" width="12" height="9" rx="1.2" stroke="currentColor" stroke-width="1.2"/><path d="M1 4l6 4 6-4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+            <a href="mailto:hello@compassmarketingsolutions.ae">hello@compassmarketingsolutions.ae</a>
+          </div>
+          <div class="pp-contact-row">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 1.5a4.5 4.5 0 0 1 4.5 4.5c0 3.5-4.5 7-4.5 7S2.5 9.5 2.5 6A4.5 4.5 0 0 1 7 1.5z" stroke="currentColor" stroke-width="1.2"/><circle cx="7" cy="6" r="1.5" stroke="currentColor" stroke-width="1.2"/></svg>
+            <span>Compass Marketing Solutions LLC, Dubai, United Arab Emirates</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pp-footer-note">
+        This Privacy Policy is governed by the laws of the United Arab Emirates. Any disputes arising from this policy shall be subject to the exclusive jurisdiction of the courts of Dubai.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- THREE.JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* ─────────────────────────────────────
+   SCROLL PROGRESS BAR
+───────────────────────────────────── */
+const progressFill = document.getElementById('PROGRESS-FILL');
+window.addEventListener('scroll', () => {
+  const scrolled = window.scrollY;
+  const total    = document.documentElement.scrollHeight - window.innerHeight;
+  progressFill.style.width = (total > 0 ? (scrolled / total) * 100 : 0) + '%';
+}, { passive: true });
+
+/* ─────────────────────────────────────
+   PRELOADER
+───────────────────────────────────── */
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    const pl = document.getElementById('PL');
+    pl.classList.add('gone');
+    setTimeout(() => { pl.style.display = 'none'; startTypewriter(); }, 900);
+  }, 1800);
+});
+
+/* ─────────────────────────────────────
+   CURSOR
+───────────────────────────────────── */
+const DOT  = document.getElementById('C-DOT');
+const RING = document.getElementById('C-RING');
+const GLOW = document.getElementById('C-GLOW');
+let mx = 0, my = 0, gx = 0, gy = 0;
+document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+(function cursorLoop() {
+  DOT.style.left  = mx + 'px';  DOT.style.top  = my + 'px';
+  RING.style.left = mx + 'px';  RING.style.top = my + 'px';
+  gx += (mx - gx) * 0.09; gy += (my - gy) * 0.09;
+  GLOW.style.left = gx + 'px'; GLOW.style.top = gy + 'px';
+  requestAnimationFrame(cursorLoop);
+})();
+document.querySelectorAll('a, button, .svc-card, .s-box, .process-step').forEach(el => {
+  el.addEventListener('mouseenter', () => { DOT.classList.add('hover'); RING.classList.add('hover'); });
+  el.addEventListener('mouseleave', () => { DOT.classList.remove('hover'); RING.classList.remove('hover'); });
+});
+
+/* ─────────────────────────────────────
+   MOBILE MENU
+───────────────────────────────────── */
+const HAM      = document.getElementById('HAM');
+const MOB_MENU = document.getElementById('MOB-MENU');
+let menuOpen   = false;
+
+function openMenu() {
+  menuOpen = true;
+  HAM.classList.add('open');
+  HAM.setAttribute('aria-expanded', 'true');
+  HAM.setAttribute('aria-label', 'Close menu');
+  MOB_MENU.classList.add('open');
+  MOB_MENU.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+function closeMenu() {
+  menuOpen = false;
+  HAM.classList.remove('open');
+  HAM.setAttribute('aria-expanded', 'false');
+  HAM.setAttribute('aria-label', 'Open menu');
+  MOB_MENU.classList.remove('open');
+  MOB_MENU.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+
+HAM.addEventListener('click', () => menuOpen ? closeMenu() : openMenu());
+
+// Close when a menu link is clicked
+MOB_MENU.querySelectorAll('.mob-link').forEach(link => {
+  link.addEventListener('click', closeMenu);
+});
+
+// Close on Escape
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    if (menuOpen) closeMenu();
+    if (document.getElementById('PP').classList.contains('open')) closePP();
+  }
+});
+
+/* ─────────────────────────────────────
+   NAV SCROLL
+───────────────────────────────────── */
+const NAV = document.getElementById('NAV');
+window.addEventListener('scroll', () => NAV.classList.toggle('solid', window.scrollY > 40), { passive: true });
+
+/* ─────────────────────────────────────
+   THREE.JS GLOBE
+───────────────────────────────────── */
+(function buildGlobe() {
+  const canvas = document.getElementById('globe-canvas');
+  const wrap   = canvas.parentElement;
+
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.setSize(wrap.offsetWidth, wrap.offsetHeight);
+  renderer.setClearColor(0x000000, 0);
+
+  const scene  = new THREE.Scene();
+  const aspect = wrap.offsetWidth / wrap.offsetHeight;
+  const cam    = new THREE.PerspectiveCamera(48, aspect, 0.1, 100);
+  cam.position.set(0, 0, 2.75);
+
+  /* Fibonacci dot sphere */
+  const N   = 6000;
+  const pos = new Float32Array(N * 3);
+  const phi = Math.PI * (3 - Math.sqrt(5));
+  for (let i = 0; i < N; i++) {
+    const y  = 1 - (i / (N - 1)) * 2;
+    const r  = Math.sqrt(1 - y * y);
+    const th = phi * i;
+    pos[i*3]   = r * Math.cos(th);
+    pos[i*3+1] = y;
+    pos[i*3+2] = r * Math.sin(th);
+  }
+  const dotGeo = new THREE.BufferGeometry();
+  dotGeo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const dotMat = new THREE.PointsMaterial({
+    color: 0x4a78c4, size: 0.012,
+    transparent: true, opacity: 0.85, sizeAttenuation: true
+  });
+  const dots = new THREE.Points(dotGeo, dotMat);
+  scene.add(dots);
+
+  /* Wireframe overlay */
+  const wMesh = new THREE.Mesh(
+    new THREE.SphereGeometry(1.002, 28, 18),
+    new THREE.MeshBasicMaterial({ color: 0x3f66ae, wireframe: true, transparent: true, opacity: 0.04 })
+  );
+  scene.add(wMesh);
+
+  /* Atmosphere shell */
+  const atmoMat = new THREE.MeshBasicMaterial({
+    color: 0x3f66ae, transparent: true, opacity: 0.055, side: THREE.BackSide
+  });
+  const atmo = new THREE.Mesh(new THREE.SphereGeometry(1.15, 32, 32), atmoMat);
+  scene.add(atmo);
+
+  /* Equatorial glow ring */
+  const ringMesh = new THREE.Mesh(
+    new THREE.TorusGeometry(1.2, 0.006, 8, 120),
+    new THREE.MeshBasicMaterial({ color: 0x5a85d4, transparent: true, opacity: 0.35 })
+  );
+  ringMesh.rotation.x = Math.PI * 0.22;
+  scene.add(ringMesh);
+
+  /* Second orbit ring */
+  const ring2 = new THREE.Mesh(
+    new THREE.TorusGeometry(1.35, 0.003, 8, 100),
+    new THREE.MeshBasicMaterial({ color: 0x3f66ae, transparent: true, opacity: 0.18 })
+  );
+  ring2.rotation.x = -Math.PI * 0.45;
+  ring2.rotation.z = Math.PI * 0.15;
+  scene.add(ring2);
+
+  /* Ambient particle halo */
+  const pN = 350;
+  const pP = new Float32Array(pN * 3);
+  for (let i = 0; i < pN; i++) {
+    const r2  = 1.5 + Math.random() * 0.9;
+    const th2 = Math.random() * Math.PI * 2;
+    const ph2 = Math.random() * Math.PI;
+    pP[i*3]   = r2 * Math.sin(ph2) * Math.cos(th2);
+    pP[i*3+1] = r2 * Math.cos(ph2);
+    pP[i*3+2] = r2 * Math.sin(ph2) * Math.sin(th2);
+  }
+  const haloGeo = new THREE.BufferGeometry();
+  haloGeo.setAttribute('position', new THREE.BufferAttribute(pP, 3));
+  const halo = new THREE.Points(haloGeo,
+    new THREE.PointsMaterial({ color: 0x3f66ae, size: 0.007, transparent: true, opacity: 0.38, sizeAttenuation: true })
+  );
+  scene.add(halo);
+
+  /* Mouse influence */
+  let mTiltX = 0, mTiltY = 0;
+  document.addEventListener('mousemove', e => {
+    mTiltX = (e.clientX / window.innerWidth  - 0.5) * 0.55;
+    mTiltY = (e.clientY / window.innerHeight - 0.5) * 0.38;
+  });
+
+  /* Resize */
+  window.addEventListener('resize', () => {
+    renderer.setSize(wrap.offsetWidth, wrap.offsetHeight);
+    cam.aspect = wrap.offsetWidth / wrap.offsetHeight;
+    cam.updateProjectionMatrix();
+  });
+
+  /* Animate */
+  let t = 0;
+  (function tick() {
+    requestAnimationFrame(tick);
+    t += 0.006;
+
+    dots.rotation.y   += 0.0022;
+    wMesh.rotation.y  += 0.0022;
+    halo.rotation.y   += 0.0012;
+    ringMesh.rotation.z += 0.0014;
+    ring2.rotation.z  -= 0.0008;
+
+    dots.rotation.x  += (mTiltY * 0.35 - dots.rotation.x)  * 0.035;
+    wMesh.rotation.x += (mTiltY * 0.35 - wMesh.rotation.x) * 0.035;
+    dots.rotation.z  += (-mTiltX * 0.18 - dots.rotation.z)  * 0.035;
+    wMesh.rotation.z += (-mTiltX * 0.18 - wMesh.rotation.z) * 0.035;
+
+    atmoMat.opacity = 0.045 + Math.sin(t) * 0.025;
+    dotMat.opacity  = 0.78  + Math.sin(t * 1.4) * 0.1;
+    ringMesh.material.opacity = 0.28 + Math.sin(t * 0.8) * 0.12;
+
+    renderer.render(scene, cam);
+  })();
+})();
+
+/* ─────────────────────────────────────
+   TYPEWRITER
+───────────────────────────────────── */
+const phrases = [
+  'Real Estate Decisions.',
+  'E-Commerce Growth.',
+  'Showroom Traffic.',
+  'Corporate Authority.'
+];
+let pI = 0, cI = 0, del = false;
+const TXT = document.getElementById('TXT');
+
+function startTypewriter() { typeStep(); }
+function typeStep() {
+  const cur = phrases[pI];
+  if (!del) {
+    TXT.textContent = cur.slice(0, cI + 1);
+    cI++;
+    if (cI === cur.length) { del = true; setTimeout(typeStep, 2400); return; }
+  } else {
+    TXT.textContent = cur.slice(0, cI - 1);
+    cI--;
+    if (cI === 0) { del = false; pI = (pI + 1) % phrases.length; }
+  }
+  setTimeout(typeStep, del ? 42 : 82);
+}
+
+/* ─────────────────────────────────────
+   COUNTERS
+───────────────────────────────────── */
+const cntObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting || e.target._done) return;
+    e.target._done = true;
+    const el  = e.target;
+    const to  = parseInt(el.dataset.to);
+    const dur = 1900;
+    const t0  = performance.now();
+    (function frame(now) {
+      const p    = Math.min((now - t0) / dur, 1);
+      const ease = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(ease * to);
+      if (p < 1) requestAnimationFrame(frame);
+      else el.textContent = to;
+    })(t0);
+    cntObs.unobserve(el);
+  });
+}, { threshold: 0.5 });
+document.querySelectorAll('.cnt').forEach(el => cntObs.observe(el));
+
+/* ─────────────────────────────────────
+   REVEAL ON SCROLL
+───────────────────────────────────── */
+const rvObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); rvObs.unobserve(e.target); } });
+}, { threshold: 0.1 });
+document.querySelectorAll('.rv').forEach(el => rvObs.observe(el));
+
+/* ─────────────────────────────────────
+   3D CARD TILT
+───────────────────────────────────── */
+document.querySelectorAll('[data-tilt]').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const r  = card.getBoundingClientRect();
+    const x  = (e.clientX - r.left)  / r.width;
+    const y  = (e.clientY - r.top)   / r.height;
+    const rX = (y - 0.5) * -14;
+    const rY = (x - 0.5) *  14;
+    card.style.transform = `perspective(900px) rotateX(${rX}deg) rotateY(${rY}deg) scale(1.025)`;
+    card.style.setProperty('--mx', `${x * 100}%`);
+    card.style.setProperty('--my', `${y * 100}%`);
+  });
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg) scale(1)';
+  });
+});
+
+/* ─────────────────────────────────────
+   EMAIL COPY
+───────────────────────────────────── */
+document.getElementById('emailLink').addEventListener('click', e => {
+  e.preventDefault();
+  navigator.clipboard.writeText('hello@compassmarketingsolutions.ae').then(() => {
+    const t = document.getElementById('TOAST');
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2600);
+  });
+});
+
+/* ─────────────────────────────────────
+   SMOOTH ANCHORS
+───────────────────────────────────── */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const href = a.getAttribute('href');
+    if (href === '#') return;
+    const tgt = document.querySelector(href);
+    if (tgt) { e.preventDefault(); tgt.scrollIntoView({ behavior: 'smooth' }); }
+  });
+});
+
+/* ─────────────────────────────────────
+   PRIVACY POLICY OVERLAY
+───────────────────────────────────── */
+const PP       = document.getElementById('PP');
+const ppClose  = document.getElementById('ppClose');
+const ppBtn    = document.getElementById('privacyBtn');
+const backdrop = PP.querySelector('.pp-backdrop');
+
+function openPP(e) {
+  e && e.preventDefault();
+  PP.classList.add('open');
+  PP.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+  ppClose.focus();
+}
+function closePP() {
+  PP.classList.remove('open');
+  PP.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  ppBtn.focus();
+}
+
+ppBtn.addEventListener('click', openPP);
+ppClose.addEventListener('click', closePP);
+backdrop.addEventListener('click', closePP);
+
+ppClose.addEventListener('mouseenter', () => { DOT.classList.add('hover'); RING.classList.add('hover'); });
+ppClose.addEventListener('mouseleave', () => { DOT.classList.remove('hover'); RING.classList.remove('hover'); });
+</script>
+</body>
+</html>
